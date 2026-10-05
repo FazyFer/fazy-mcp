@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fazy-deals",
+  "version": "1.0.0",
+  "description": "Search Fazy's price-checked deals catalogue for US shoppers and show the deals as tiles, with prices backed by Fazy's own price record.",
+  "author": { "name": "Fazy", "url": "https://fazy.com" },
+  "homepage": "https://fazy.com/developers",
+  "repository": "https://github.com/FazyFer/fazy-mcp",
+  "license": "MIT",
+  "keywords": ["deals", "shopping", "prices", "price history", "mcp"]
+}

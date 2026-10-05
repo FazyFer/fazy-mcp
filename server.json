@@ -1,22 +1,21 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.fazy/deals",
-  "description": "Search a price-checked deals catalogue for US shoppers: current price, the retailer's reference price, a verified discount, and a link to the retailer's checkout. Read-only, keyless.",
-  "repository": {
-    "url": "https://github.com/FazyFer/fazy-mcp",
-    "source": "github"
-  },
-  "version": "2026.9.12",
+  "title": "Fazy",
+  "description": "Search a price-checked deals catalogue for US shoppers and show the deals as tiles: current price, the retailer's reference price, a dated fact from Fazy's own price record, and links to the deal on Fazy and at the retailer. Read-only, keyless.",
+  "version": "2026.10.5",
+  "websiteUrl": "https://fazy.com/developers",
+  "repository": { "url": "https://github.com/FazyFer/fazy-mcp", "source": "github" },
   "remotes": [
     {
-      "transport_type": "streamable-http",
+      "type": "streamable-http",
       "url": "https://fazy.com/mcp",
       "headers": [
         {
           "name": "X-Fazy-Agent",
-          "description": "Your agent's name; attributes the shopper's click to you",
-          "is_required": false,
-          "is_secret": false
+          "description": "Your agent's name; attributes the shopper's click to you. Optional: your MCP client's own name is used when absent",
+          "isRequired": false,
+          "isSecret": false
         }
       ]
     }

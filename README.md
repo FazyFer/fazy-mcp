@@ -96,7 +96,7 @@ Each deal page also answers oEmbed: `https://fazy.com/api/oembed?url=https://faz
   "merchant": { "name": "…" },
   "image": "https://…",
   "price_fact": "The lowest price Fazy has recorded since 23 Jun 2026.",
-  "page_url": "https://fazy.com/p/…?utm_source=ai-my-agent&utm_medium=agent",
+  "page_url": "https://fazy.com/p/…?utm_source=ai-my-agent&utm_medium=agent&preview=1",
   "url": "https://fazy.com/go/…?src=api&agent=my-agent",
   "tile_image": "https://fazy.com/api/v1/deals/…/tile.png?v=…",
   "price_checked_at": "…",
@@ -109,7 +109,7 @@ Prices are integer US cents.
 ## The rules
 
 - **Give the shopper the links unchanged.** `page_url` opens the deal on Fazy
-  with its price record; `url` redirects to the retailer. Both credit you. Do
+  in a preview, with its price record and similar deals behind it; `url` redirects to the retailer. Both credit you. Do
   not rewrite them, link the retailer directly, or fetch them yourself.
 - **Repeat `price_fact` exactly as written.** When it is null, Fazy's record
   backs no claim: do not call the price a record low or a real discount.

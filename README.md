@@ -51,10 +51,12 @@ GitHub Copilot, Kiro, VS Code) can install it from this repository.
 | `get_deal` | One deal by `id`, same shape. Re-check a price before recommending. |
 | `get_price_history` | Is this a good price? Dated facts from Fazy's own price record. |
 | `similar_deals` | Deals like this one. |
-| `show_deals` | Show the deals you chose as tiles: `ids` (up to 12, your order) and a `layout`: `row`, `grid`, `single` or `compare`. |
+| `show_deals` | Show deals as tiles: `ids` (up to 12, your order), or `q` with the same narrowing to search and show in one call; `layout`: `row`, `grid`, `list`, `single` or `compare`. |
 | `list_categories` | The categories covered, with a browse URL each. |
 | `catalog_slice` | A slice by category, brand, type, price band and discount, for writing about products. |
 | `post_brief` | The day's creative brief and house rules. |
+
+**Narrow a search** with `category`, `gender` (men, women), `min_discount_pct`, `fresh_only` (prices read today), `has_price_fact`, and `sort` (relevance, discount, price_low, price_high). Say what the shopper wants in plain words; these narrow and order the results, and `applied` says which were used. Every deal carries `short_title`, `save_amount` and `freshness`.
 
 Every tool is read-only (`readOnlyHint`). In hosts that run MCP Apps (ChatGPT,
 Claude, Cursor, VS Code, Copilot, Slack), `search_deals`, `similar_deals` and

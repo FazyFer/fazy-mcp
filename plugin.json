@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fazy-deals",
-  "version": "1.0.0",
-  "description": "Search Fazy's price-checked deals catalogue for US shoppers and show the deals as tiles, with prices backed by Fazy's own price record.",
+  "version": "1.1.0",
+  "description": "Fazy: price-checked deals and shoppable films. Search Fazy's price-checked deals for US shoppers and show them as tiles, each with a link to the shop. Inspiration is Shoppable.",
   "author": { "name": "Fazy", "url": "https://fazy.com" },
   "homepage": "https://fazy.com/developers",
   "repository": "https://github.com/FazyFer/fazy-mcp",
